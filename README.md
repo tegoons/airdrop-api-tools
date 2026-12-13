@@ -30,4 +30,5 @@ Keyless airdrop research helpers: DexScreener, GeckoTerminal and DeFiLlama looku
 - Catatan 27: cek vesting.
 - Catatan 28: pantau tvl.
 - Catatan 29: cek pool.
+- Catatan 30: bandingkan dex.
 - 
