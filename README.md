@@ -49,4 +49,5 @@ Keyless airdrop research helpers: DexScreener, GeckoTerminal and DeFiLlama looku
 - Catatan 46: simpan catatan.
 - Catatan 47: ukur likuiditas.
 - Catatan 48: cek anomali.
+- Catatan 49: pantau emisi.
 - 
