@@ -40,4 +40,5 @@ Keyless airdrop research helpers: DexScreener, GeckoTerminal and DeFiLlama looku
 - Catatan 37: simpan data.
 - Catatan 38: ukur volume.
 - Catatan 39: cek emisi.
+- Catatan 40: pantau kontrak.
 - 
