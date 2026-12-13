@@ -27,4 +27,5 @@ Keyless airdrop research helpers: DexScreener, GeckoTerminal and DeFiLlama looku
 - Catatan 24: tandai anomali.
 - Catatan 25: simpan riset.
 - Catatan 26: ukur slippage.
+- Catatan 27: cek vesting.
 - 
