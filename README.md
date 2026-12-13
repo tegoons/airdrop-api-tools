@@ -44,4 +44,5 @@ Keyless airdrop research helpers: DexScreener, GeckoTerminal and DeFiLlama looku
 - Catatan 41: cek jaringan.
 - Catatan 42: saring harga.
 - Catatan 43: catat pool.
+- Catatan 44: periksa token.
 - 
