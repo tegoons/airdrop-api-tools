@@ -8,4 +8,5 @@ Keyless airdrop research helpers: DexScreener, GeckoTerminal and DeFiLlama looku
 -    Catatan 5: periksa umur pool sebelum masuk.
 - Catatan 6: catat alamat kontrak dari sumber resmi.
 - Catatan 7: bandingkan harga antar DEX utama.
+- Catatan 8: pantau perubahan likuiditas harian.
 - 
