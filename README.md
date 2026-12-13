@@ -14,4 +14,5 @@ Keyless airdrop research helpers: DexScreener, GeckoTerminal and DeFiLlama looku
 - Catatan 11: cek slippage sebelum swap.
 - Catatan 12: tandai pool dengan volume anomali.
 - Catatan 13: cek jadwal vesting token.
+- Catatan 14: periksa kepemilikan likuiditas pool.
 - 
