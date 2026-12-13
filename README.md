@@ -16,4 +16,5 @@ Keyless airdrop research helpers: DexScreener, GeckoTerminal and DeFiLlama looku
 - Catatan 13: cek jadwal vesting token.
 - Catatan 14: periksa kepemilikan likuiditas pool.
 - Catatan 15: pantau emisi token mingguan.
+- Catatan 16: cek likuiditas.
 - 
