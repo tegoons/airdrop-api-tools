@@ -4,4 +4,5 @@ Keyless airdrop research helpers: DexScreener, GeckoTerminal and DeFiLlama looku
 - Catatan 1: cek pasangan token lewat DexScreener.
 -  Catatan 2: bandingkan likuiditas pool di GeckoTerminal.
 -   Catatan 3: pantau TVL protokol di DeFiLlama.
--   
+-    Catatan 4: saring token berdasarkan volume 24 jam.
+-    
