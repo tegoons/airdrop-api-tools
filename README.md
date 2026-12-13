@@ -19,4 +19,5 @@ Keyless airdrop research helpers: DexScreener, GeckoTerminal and DeFiLlama looku
 - Catatan 16: cek likuiditas.
 - Catatan 17: pantau volume.
 - Catatan 18: cek kontrak.
+- Catatan 19: cek harga.
 - 
