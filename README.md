@@ -22,4 +22,5 @@ Keyless airdrop research helpers: DexScreener, GeckoTerminal and DeFiLlama looku
 - Catatan 19: cek harga.
 - Catatan 20: pantau pool.
 - Catatan 21: saring token.
+- Catatan 22: catat jaringan.
 - 
