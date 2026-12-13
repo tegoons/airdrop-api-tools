@@ -6,4 +6,5 @@ Keyless airdrop research helpers: DexScreener, GeckoTerminal and DeFiLlama looku
 -   Catatan 3: pantau TVL protokol di DeFiLlama.
 -    Catatan 4: saring token berdasarkan volume 24 jam.
 -    Catatan 5: periksa umur pool sebelum masuk.
--    
+- Catatan 6: catat alamat kontrak dari sumber resmi.
+- 
