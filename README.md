@@ -55,4 +55,5 @@ Keyless airdrop research helpers: DexScreener, GeckoTerminal and DeFiLlama looku
 - Catatan 52: catat harga.
 - Catatan 53: periksa pool.
 - Catatan 54: tandai token.
+- Catatan 55: simpan pool.
 - 
