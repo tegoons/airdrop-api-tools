@@ -10,4 +10,5 @@ Keyless airdrop research helpers: DexScreener, GeckoTerminal and DeFiLlama looku
 - Catatan 7: bandingkan harga antar DEX utama.
 - Catatan 8: pantau perubahan likuiditas harian.
 - Catatan 9: verifikasi jaringan sebelum transaksi.
+- Catatan 10: simpan hasil riset per jaringan.
 - 
