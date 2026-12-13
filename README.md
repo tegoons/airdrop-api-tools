@@ -37,4 +37,5 @@ Keyless airdrop research helpers: DexScreener, GeckoTerminal and DeFiLlama looku
 - Catatan 34: catat token.
 - Catatan 35: verifikasi token.
 - Catatan 36: tandai pool.
+- Catatan 37: simpan data.
 - 
